@@ -1,208 +1,123 @@
 <div align="center">
 
-<img src="./lab-hero.svg" width="100%" alt="Jeffin Mathew — AI Systems Lab" />
+<img src="./lab-hero.svg" width="100%" alt="AI Systems Lab" />
 
-### JEFFIN MATHEW
+# AI systems that turn evidence into action
 
-**Artificial Intelligence & Data Science · Machine Learning · Intelligent Systems**
+**AI & Data Science student · Applied machine learning · Reliable AI systems**
 
-I build AI systems that move from **signals and data → models → decisions → action.**
+Building research prototypes at the intersection of machine learning, information retrieval, automation and decision-making.
 
-<a href="https://github.com/JEFFIN-alt"><img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub"/></a>
-&nbsp;&nbsp;
-<a href="mailto:jeffinmathew453@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="34" alt="Email"/></a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/jeffin-mathew-496a82337/"><img src="https://skillicons.dev/icons?i=linkedin" width="34" alt="LinkedIn"/></a>
-&nbsp;&nbsp;
-<a href="https://www.instagram.com/jxeffin/"><img src="https://skillicons.dev/icons?i=instagram" width="34" alt="Instagram"/></a>
+[LinkedIn](https://www.linkedin.com/in/jeffin-mathew-496a82337/) · [Email](mailto:jeffinmathew453@gmail.com) · [Repositories](https://github.com/JEFFIN-alt?tab=repositories)
 
 </div>
 
 ---
 
-## THE LAB
-
-<table>
-<tr>
-<td width="25%" align="center">
-
-**PERCEPTION**  
-Computer Vision  
-Sensor Fusion  
-Time-Series
-
-</td>
-<td width="25%" align="center">
-
-**LEARNING**  
-Machine Learning  
-Deep Learning  
-Representation
-
-</td>
-<td width="25%" align="center">
-
-**REASONING**  
-LLMs  
-RAG  
-AI Agents
-
-</td>
-<td width="25%" align="center">
-
-**ACTION**  
-Automation  
-Control  
-Applications
-
-</td>
-</tr>
-</table>
-
-> The interesting part isn't the model alone. It's designing the **system around the model** so intelligence can survive contact with a real problem.
-
----
-
-## SYSTEMS IN THE LAB
+## Featured engineering projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌊 Reservoir Intelligence
+### [PROMETHEUS](https://github.com/JEFFIN-alt/PROMETHEUS)
+**Local ML research infrastructure**
 
-**Multi-Reservoir Water Management & Flood Prevention**
+Transactional checkpoints, recovery and bounded calibration for reliable model experimentation on consumer hardware.
 
-A research project exploring inflow forecasting, reservoir-network simulation, intelligent release decisions, continual learning, and operator-facing visualization for balancing water preservation with flood risk.
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `NetworkX` `Plotly` `Streamlit`
-
-**[Repository →](https://github.com/JEFFIN-alt/AI-BASED-MULTI-RESERVOIR-WATER-MANAGEMENT-AND-FLOOD-PREVENTION-SYSTEM)**
+`Python` `PyTorch` `WSL2` · Research prototype
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Motor Intelligence
+### [LEGAL RAG](https://github.com/JEFFIN-alt/legal-rag-system)
+**Evidence-grounded legal retrieval**
 
-**LSTM Multi-Sensor Anomaly Detection**
+Hybrid BM25 and semantic retrieval, reciprocal rank fusion, cross-encoder reranking and evidence-grounded generation for Indian legal documents.
 
-A real-time predictive-maintenance system combining Arduino sensing, multivariate time-series data, an LSTM Autoencoder, anomaly scoring, dashboards, and NASA CMAPSS RUL experiments.
-
-`TensorFlow` `Keras` `LSTM` `Arduino` `MPU6050` `Flask` `Streamlit`
-
-**[Repository →](https://github.com/JEFFIN-alt/lstm-motor-anomaly-detection)**
+`RAG` `Information Retrieval` `Gemini`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
-### ◈ OpenLLM Gateway
+### [Reservoir Intelligence](https://github.com/JEFFIN-alt/AI-BASED-MULTI-RESERVOIR-WATER-MANAGEMENT-AND-FLOOD-PREVENTION-SYSTEM)
+**AI for water management**
 
-A lightweight multi-model AI application using OpenRouter, with model switching, free-model routing, session memory, and a Streamlit interface.
+Research exploring inflow forecasting, reservoir-network simulation and intelligent release decisions.
+
+`Forecasting` `NetworkX` `Streamlit`
+
+</td>
+<td valign="top">
+
+### [ORION](https://github.com/JEFFIN-alt/orion)
+**Evidence-aware workflow infrastructure**
+
+Persistent projects, approved plans, deterministic workers and dependency-aware workflow inspection.
+
+`Python` `SQLite` · Core foundation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [Motor Intelligence](https://github.com/JEFFIN-alt/lstm-motor-anomaly-detection)
+**Industrial anomaly detection**
+
+Multi-sensor time-series analysis, LSTM autoencoders, anomaly scoring and predictive-maintenance experiments.
+
+`TensorFlow` `Arduino` `Time Series`
+
+</td>
+<td valign="top">
+
+### [OpenLLM Gateway](https://github.com/JEFFIN-alt/OpenLLM-Gateway)
+**Multi-model AI interface**
+
+Exploring accessible LLM applications, model switching and free-model routing.
 
 `Python` `Streamlit` `OpenRouter`
 
-**[Repository →](https://github.com/JEFFIN-alt/OpenLLM-Gateway)**  
-**[Live demo →](https://openllm.streamlit.app/)**
-
-</td>
-<td width="50%" valign="top">
-
-### ◎ Smart Attendance
-
-A practical computer-vision / automation project focused on turning a routine attendance workflow into a more intelligent application.
-
-**[Repository →](https://github.com/JEFFIN-alt/smart-attendance_system)**
+[Live demo](https://openllm.streamlit.app/)
 
 </td>
 </tr>
 </table>
 
----
+## Research direction
 
-## ENGINEERING DECK
+| Area | Focus |
+| :--- | :--- |
+| Reliable AI infrastructure | Recovery, reproducibility, resource-aware experimentation |
+| Information retrieval | Hybrid search, reranking and evidence-grounded reasoning |
+| Autonomous intelligence | Opportunity discovery, uncertainty and decision support |
+| Applied ML | Forecasting, anomaly detection and intelligent control |
 
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td>Python · C · Java · SQL</td>
-</tr>
-<tr>
-<td><b>AI / ML</b></td>
-<td>TensorFlow · Keras · Scikit-learn · LSTM</td>
-</tr>
-<tr>
-<td><b>LLM / GenAI</b></td>
-<td>LangChain · OpenRouter · LLM Applications</td>
-</tr>
-<tr>
-<td><b>Data</b></td>
-<td>Pandas · NumPy · Plotly · Time-Series</td>
-</tr>
-<tr>
-<td><b>Apps</b></td>
-<td>Streamlit · Flask · Jupyter</td>
-</tr>
-<tr>
-<td><b>Systems</b></td>
-<td>Arduino · Git · Linux</td>
-</tr>
-</table>
+**On the drawing board — ARGUS:** a proposed personal intelligence research system exploring decision-driven information gathering and unexpected opportunity discovery. Currently a concept, not a released product.
+
+## Engineering toolkit
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,c,java,mysql,tensorflow,pytorch,opencv,git,linux,arduino,flask" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,git,linux,arduino,flask" alt="Tools used or explored" />
 </p>
 
----
+**Working with:** Python, PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, SQLite, Streamlit, Git and Linux.
 
-## ACTIVE WORKBENCH
+## Open to collaboration
 
-```text
-┌─ BUILDING ────────────────────────────────────────────────────────┐
-│  OpenLLM Gateway                                                   │
-│  LLM application patterns · multi-model interfaces                │
-│                                                                    │
-│  Multi-Sensor Motor Intelligence                                   │
-│  anomaly detection · time-series intelligence · predictive maint. │
-│                                                                    │
-│  Reservoir Intelligence                                            │
-│  forecasting · simulation · intelligent control                    │
-└────────────────────────────────────────────────────────────────────┘
+Interested in research collaborations, open-source contributions and AI engineering opportunities involving reliable ML systems, retrieval and applied intelligence.
 
-┌─ EXPLORING ───────────────────────────────────────────────────────┐
-│  RAG · AI Agents · multimodal AI · intelligent automation          │
-│  turning model capability into reliable end-to-end systems         │
-└────────────────────────────────────────────────────────────────────┘
-```
+Explore a repository, try its documented setup, or open an issue with feedback. If a project is useful to you, a star helps others discover it.
 
 ---
-
-## HOW I THINK ABOUT AI
 
 <div align="center">
 
-**PERCEIVE**  →  **REASON**  →  **DECIDE**  →  **ACT**
+**Experiment → Measure → Understand → Improve**
 
-</div>
-
-I’m interested in systems where machine learning is only one layer of the solution: perception feeds a model, models feed reasoning, reasoning shapes decisions, and decisions become useful actions.
-
-That path naturally leads me toward **LLMs, RAG, agentic systems, multimodal perception, time-series intelligence, and automation**.
-
----
-
-## LAB NOTES
-
-**Current identity:** AI & Data Science student building practical intelligent systems.  
-**Favorite territory:** where data science meets software, hardware, and decision-making.  
-**Approach:** experiment → measure → understand → improve → ship.
-
-<div align="center">
-
----
-
-`AI SYSTEMS LAB // JEFFIN MATHEW`  
 *Learning in public. Building with intent.*
 
 </div>
