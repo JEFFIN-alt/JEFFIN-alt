@@ -1,9 +1,18 @@
 # 🐍 Daily Python & DSA
 
-One concept, one problem, every day — building interview-ready Python and DSA, step by step.
+Learning Python properly, from zero — one small concept, one exercise, every day.
+No copy-paste without understanding: read it, type it, explain it out loud.
 
-| Day | Date | Topic | Problem |
-| :--- | :--- | :--- | :--- |
-| 001 | 23 Dec 2026 | Hash maps (dict) | [Two Sum](day-001-hashmaps-two-sum/) |
+## Phase 0 — Python basics (start here)
+| Lesson | Date | Topic |
+| :--- | :--- | :--- |
+| Basics 01 | 23 Dec 2026 | [Variables, types & printing](basics-01-variables-and-types/) |
+
+Roadmap: variables → conditions → loops → strings → lists → dicts/sets → functions → files/errors → OOP basics → then DSA patterns.
+
+## Preview (for later, after basics)
+| Day | Topic | Problem |
+| :--- | :--- | :--- |
+| 001 | Hash maps (dict) | [Two Sum](day-001-hashmaps-two-sum/) — revisit after dicts lesson |
 
 **Rule:** understand it, code it, explain it out loud. A streak with substance.
