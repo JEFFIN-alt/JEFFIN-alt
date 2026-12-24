@@ -7,6 +7,7 @@ No copy-paste without understanding: read it, type it, explain it out loud.
 | Lesson | Date | Topic |
 | :--- | :--- | :--- |
 | Basics 01 | 23 Dec 2026 | [Variables, types & printing](basics-01-variables-and-types/) |
+| Basics 02 | 24 Dec 2026 | [Input & output](basics-02-input-and-output/) |
 
 Roadmap: variables → conditions → loops → strings → lists → dicts/sets → functions → files/errors → OOP basics → then DSA patterns.
 
