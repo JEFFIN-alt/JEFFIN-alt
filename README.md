@@ -4,12 +4,15 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-jeffin--alt.github.io-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jeffin-alt.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeffin_Mathew-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeffin-mathew-496a82337/)
 [![Email](https://img.shields.io/badge/Email-jeffinmathew453@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeffinmathew453@gmail.com)
 [![Open to work](https://img.shields.io/badge/Open_to-AI%2FML_Internships_2027-22c55e?style=for-the-badge)](#lets-build-something)
 [![Location](https://img.shields.io/badge/Kerala-India-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white)](#lets-build-something)
 
 **Final-year B.Tech in Artificial Intelligence & Data Science (2027)** · Vimal Jyothi Engineering College, Kannur
+
+**🌐 Portfolio: [jeffin-alt.github.io](https://jeffin-alt.github.io)**
 
 I don't just train models in notebooks — I wire them to **sensors, cameras, documents and simulators**, then ship dashboards people can actually use.
 
@@ -143,7 +146,7 @@ Real-time webcam face detection and **LBPH recognition** with OpenCV, automated 
 
 Interested in applied AI, retrieval systems, predictive maintenance or research collaboration?
 
-**[📧 jeffinmathew453@gmail.com](mailto:jeffinmathew453@gmail.com)** · **[💼 LinkedIn](https://www.linkedin.com/in/jeffin-mathew-496a82337/)**
+**[📧 jeffinmathew453@gmail.com](mailto:jeffinmathew453@gmail.com)** · **[💼 LinkedIn](https://www.linkedin.com/in/jeffin-mathew-496a82337/)** · **[🌐 Portfolio](https://jeffin-alt.github.io)**
 
 <br/>
 
