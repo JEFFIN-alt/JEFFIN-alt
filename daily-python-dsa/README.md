@@ -13,6 +13,7 @@ No copy-paste without understanding: read it, type it, explain it out loud.
 | Basics 05 | 27 Dec 2026 | [Comparison & logic](basics-05-comparison-and-logic/) |
 | Basics 06 | 28 Dec 2026 | [While loops](basics-06-while-loops/) |
 | Basics 07 | 29 Dec 2026 | [Revision + mini quiz (Basics 01–06)](basics-07-revision-and-quiz/) |
+| Basics 08 | 30 Dec 2026 | [For loops & range](basics-08-for-loops-and-range/) |
 
 Roadmap: variables → conditions → loops → strings → lists → dicts/sets → functions → files/errors → OOP basics → then DSA patterns.
 
